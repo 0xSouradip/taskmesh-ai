@@ -17,8 +17,8 @@ export const TEAM = [
   {
     name: 'Angshu Sarkar',
     role: 'Frontend Engineer',
-    tagline: 'Computer science student',
-    bio: 'Student developer focused on frontend engineering, component systems, Tailwind CSS and state management. Builds the interfaces that make small tasks easy to pick up.',
+    tagline: 'Civil engineering student',
+    bio: 'Passionate civil engineering student driven by curiosity, constantly gathering new knowledge across structural design, emerging tech, and frontend engineering. Crafts responsive component systems with Tailwind CSS and state management that make small tasks easy to pick up.',
     image: '/team/angshu.jpg',
     email: 'sarkarangshu04@gmail.com',
     github: null,

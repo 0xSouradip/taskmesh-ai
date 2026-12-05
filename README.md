@@ -195,7 +195,7 @@ TaskMesh is designed and built by a team of student developers passionate about 
   * Email: ghoshsouradip@gmail.com
 
 * **Angshu Sarkar** — **Frontend Engineer**  
-  *Engineering student and creative frontend developer. Built the React 19 component library, the Tailwind design tokens, and the task board interactions.*  
+  *Passionate Civil Engineering student with a curious mindset for gathering new knowledge and exploring emerging technologies, alongside creative frontend development. Built the React 19 component library, the Tailwind design tokens, and the task board interactions.*  
   * Email: sarkarangshu04@gmail.com
 
 * **Sneha Mukherjee** — **Frontend Engineer**  
