@@ -28,8 +28,8 @@ export const TEAM = [
   {
     name: 'Sneha Mukherjee',
     role: 'Frontend Engineer',
-    tagline: 'Engineering student',
-    bio: 'Engineering student working on modern JavaScript, accessible design and motion. Turns task requirements into clear, usable flows.',
+    tagline: 'Civil engineering student',
+    bio: 'Civil engineering student with a strong interest in modern JavaScript, accessible design, and motion. Passionate about building interactive, user-friendly interfaces and turning task requirements into clear, usable flows.',
     image: '/team/sneha.jpg',
     email: 'snehamukherjee387@gmail.com',
     github: null,
