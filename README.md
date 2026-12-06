@@ -190,7 +190,7 @@ The build doesn't need any of these variables, so a missing value never breaks a
 TaskMesh is designed and built by a team of student developers passionate about AI systems, modular software engineering, and decentralized collaboration:
 
 * **Souradip Ghosh** — **Lead Engineer & AI Architect**  
-  *19-year-old student with a Pure Science background and a deep passion for technology and distributed systems programming. Architected the TaskMesh dependency engine, the Gemini planning and review pipeline, and the full-stack infrastructure.*  
+  *20-year-old student with a Pure Science background and a deep passion for technology and distributed systems programming. Architected the TaskMesh dependency engine, the Gemini planning and review pipeline, and the full-stack infrastructure.*  
   * GitHub: [@0xSouradip](https://github.com/0xSouradip)  
   * Email: ghoshsouradip@gmail.com
 
